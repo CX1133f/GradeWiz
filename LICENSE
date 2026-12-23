@@ -1,0 +1,52 @@
+# 智阅 AI（GradeWiz）许可协议 / License
+
+Copyright (c) 2026 Soar（Gitee: CX521fly）
+
+## 中文条款
+
+1. **允许的非商业使用**
+   在保留本版权声明和本许可全文的前提下，任何人可以免费复制、修改、运行和分发本软件，
+   用于个人学习、教学研究、技能演示等**非商业目的**。
+
+2. **商业使用需要授权**
+   任何商业目的的使用均须事先获得版权人的书面许可，包括但不限于：
+   - 将本软件或其修改版本用于对外经营的产品或服务（含 SaaS 运营）；
+   - 将本软件集成、嵌入或捆绑到任何商业软件、硬件或解决方案中；
+   - 基于本软件向第三方提供收费服务或技术支持。
+
+   如需商用授权，请通过 Gitee 仓库 Issues 或作者公开联系方式联系洽谈。
+
+3. **禁止事项**
+   不得移除或修改版权声明与许可文本；不得将本软件以允许商业使用的条款再许可或再分发。
+
+4. **免责声明**
+   本软件按"现状"提供，不带任何明示或暗示的担保。作者不对使用本软件（含批改结果错误、
+   数据丢失等）造成的任何损失承担责任。学生数据的使用合规性由使用者自行负责。
+
+## English Terms
+
+1. **Permitted Non-Commercial Use**
+   Subject to retaining this copyright notice and the full license text, anyone may freely
+   copy, modify, run and distribute this software for **non-commercial purposes** such as
+   personal study, teaching research and demonstrations.
+
+2. **Commercial Use Requires a License**
+   Any commercial use requires prior written permission from the copyright holder, including
+   but not limited to:
+   - using this software or its derivatives in a product or service offered for revenue
+     (including SaaS operation);
+   - integrating, embedding or bundling this software into commercial software, hardware
+     or solutions;
+   - providing paid services or technical support based on this software to third parties.
+
+   For a commercial license, please contact the author via the Gitee repository Issues or
+   other public contact channels.
+
+3. **Restrictions**
+   Do not remove or alter the copyright notice or license text; do not sublicense or
+   redistribute this software under terms that permit commercial use.
+
+4. **Disclaimer**
+   This software is provided "AS IS", without warranty of any kind. The author is not liable
+   for any damages arising from its use (including grading errors or data loss). Users are
+   solely responsible for the lawful handling of student data.

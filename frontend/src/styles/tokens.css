@@ -1,0 +1,123 @@
+/* ============================================================
+   智阅 AI · 设计令牌
+   视觉语言：墨蓝工作台 —— 深墨导航栏 + 纸面内容区 + 靛蓝主色
+   所有文本 / 背景配对均已实测 ≥ 4.5:1（见 .workbuddy/contrast.mjs）
+   ============================================================ */
+:root {
+  /* ---------- 字体 ---------- */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-num: "Inter", "Segoe UI", "Microsoft YaHei", sans-serif;
+
+  /* ---------- 字号阶梯 ---------- */
+  --fs-11: 11.5px;  /* 角标 / 计数 */
+  --fs-12: 12.5px;  /* 次级说明 / 表单标签 */
+  --fs-13: 13.5px;  /* 正文 */
+  --fs-14: 15px;    /* 小标题 */
+  --fs-16: 17px;    /* 区块标题 */
+  --fs-20: 21px;    /* 页面标题 */
+  --fs-24: 26px;    /* 数值 / 强调 */
+
+  /* ---------- 间距（区块节奏 16px） ---------- */
+  --space-1: 4px;  --space-2: 6px;  --space-3: 10px; --space-4: 14px;
+  --space-5: 16px; --space-6: 20px; --space-7: 24px; --space-8: 28px;
+  --space-9: 32px; --space-10: 40px;
+
+  /* ---------- 纸面（内容区） ---------- */
+  --canvas: #f2f4f9;
+  --canvas-2: #e9ecf4;
+  --surface: #ffffff;
+  --surface-2: #f7f8fc;
+  --surface-3: #eef1f7;
+  --border: #e2e6ef;
+  --border-2: #cfd6e3;
+  --border-strong: #b7c0d3;
+
+  /* ---------- 文字阶 ---------- */
+  --text: #151a2b;        /* 17.3:1 */
+  --text-2: #39435a;      /*  9.9:1 */
+  --text-3: #4e5972;      /*  7.0:1 */
+  --text-4: #616c85;      /*  5.3:1 —— 旧版 #94a3b8 只有 2.37:1 */
+  --inverse: #ffffff;
+
+  /* ---------- 品牌：靛蓝 ---------- */
+  --primary: #4338ca;
+  --primary-hover: #3730a3;
+  --primary-active: #312e81;
+  --primary-bright: #6366f1;
+  --primary-soft: #eef0fe;
+  --primary-soft-2: #e0e3fc;
+  --primary-border: #c7cbf6;
+  --primary-ink: #ffffff;
+
+  /* ---------- 语义色（与批阅判定同源） ---------- */
+  --success: #047857;      --success-soft: #ecfdf5; --success-border: #a7f3d0;
+  --warning: #b45309;      --warning-soft: #fff7ed; --warning-border: #fcd9b6;
+  --danger: #be123c;       --danger-soft: #fff1f3; --danger-border: #fbc7d2;
+  --info: #0e7490;         --info-soft: #ecfeff;    --info-border: #a5e8f5;
+  --accent: #0f766e;       --accent-soft: #effcf9;  --accent-border: #a7e8df;
+
+  /* ---------- 墨蓝导航栏 ---------- */
+  --rail: #161a2c;
+  --rail-2: #1d2238;
+  --rail-3: #272d47;
+  --rail-text: #c9d0e0;
+  --rail-dim: #98a2b8;
+  --rail-line: rgba(255, 255, 255, .09);
+  --rail-active: rgba(255, 255, 255, .10);
+
+  /* ---------- 原卷深色纸面 ---------- */
+  --paper-bg: #131829;
+  --paper-text: #e8ecf5;
+  --paper-dim: #a9b3c8;
+  --paper-line: rgba(255, 255, 255, .14);
+
+  --ink: #151a2b;
+  --ink-2: #0f1322;
+  --mark-pen: #be123c;
+
+  /* ---------- 圆角 ---------- */
+  --r-xs: 5px; --r-sm: 7px; --r-md: 10px; --r-lg: 14px; --r-xl: 18px; --r-full: 999px;
+
+  /* ---------- 阴影（只留三级，卡片默认无投影） ---------- */
+  --shadow-1: 0 1px 2px rgba(21, 26, 43, .06);
+  --shadow-2: 0 10px 28px -12px rgba(21, 26, 43, .24);
+  --shadow-3: 0 28px 64px -20px rgba(21, 26, 43, .34);
+  --shadow-primary: 0 6px 16px -6px rgba(67, 56, 202, .45);
+
+  /* ---------- 动效 ---------- */
+  --fast: 120ms cubic-bezier(.4, 0, .2, 1);
+  --base: 200ms cubic-bezier(.4, 0, .2, 1);
+
+  /* ---------- 焦点环 ---------- */
+  --ring: 0 0 0 3px rgba(99, 102, 241, .35);
+
+  /* ---------- Element Plus 对齐 ---------- */
+  --el-color-primary: #4338ca;
+  --el-color-primary-light-3: #6d66dd;
+  --el-color-primary-light-5: #928de8;
+  --el-color-primary-light-7: #b9b6f1;
+  --el-color-primary-light-8: #d3d1f7;
+  --el-color-primary-light-9: #eef0fe;
+  --el-color-primary-dark-2: #3730a3;
+  --el-color-success: #047857;
+  --el-color-warning: #b45309;
+  --el-color-danger: #be123c;
+  --el-color-error: #be123c;
+  --el-color-info: #0e7490;
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 7px;
+  --el-border-color: #e2e6ef;
+  --el-border-color-light: #e8ebf2;
+  --el-border-color-lighter: #eef0f6;
+  --el-text-color-primary: #151a2b;
+  --el-text-color-regular: #39435a;
+  --el-text-color-secondary: #4e5972;
+  --el-text-color-placeholder: #616c85;
+  --el-fill-color-blank: #ffffff;
+  --el-fill-color-light: #f7f8fc;
+  --el-fill-color-lighter: #fafbfd;
+  --el-font-size-base: 13.5px;
+  --el-component-size: 36px;
+  --el-component-size-small: 32px;
+  --el-font-family: var(--font-sans);
+}
